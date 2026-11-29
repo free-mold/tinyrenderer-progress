@@ -1,0 +1,3 @@
+model,vertices,triangles,zero_area_triangles,min_angle_deg_p5,min_angle_deg_p50,min_angle_deg_p95,area_model_units2_p5,area_model_units2_p50,area_model_units2_p95
+camera,8850,6972,18,0.64213033,14.723372,43.593153,1.8760201e-06,1.8496914e-05,0.0010854505
+tripod,3657,3059,0,3.3352124,22.499801,44.723264,9.0726096e-06,9.6408603e-05,0.003991667

@@ -1,0 +1,7 @@
+newmtl Wood
+Kd 1 1 1
+map_Kd wood.png
+
+newmtl Metal
+Kd 1 1 1
+map_Kd metal.png
